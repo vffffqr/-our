@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><title>Кошик — Tempus</title></head>
+<body data-page="cart">
+<header class="site-header"><div class="wrap"><a class="logo" href="index.html">Tempus</a>
+<nav class="nav" aria-label="Основне меню"><a href="index.html" >Головна</a><a href="catalog.html" >Каталог</a><a class="cart-link" href="cart.html" aria-current="page">Кошик <span class="badge">0</span></a></nav></div></header>
+<main><div class="wrap">
+  <div class="page-title"><h1>Кошик</h1></div>
+  <div id="cartBox"><div class="cart-layout">
+    <div id="items"></div>
+    <aside class="summary">
+      <h2>Ваше замовлення</h2>
+      <div class="sum-line"><span>Товари</span><span id="sub">$0</span></div>
+      <div class="sum-line"><span>Доставка</span><span>Безкоштовно</span></div>
+      <div class="sum-line total"><span>Разом</span><span id="tot">$0</span></div>
+      <form id="checkout">
+        <label>Ім'я<input name="name" required autocomplete="name"></label>
+        <label>Телефон<input name="phone" type="tel" required autocomplete="tel"></label>
+        <label>Адреса доставки<input name="address" required autocomplete="street-address"></label>
+        <button class="btn dark" type="submit">Оформити замовлення</button>
+      </form>
+    </aside>
+  </div></div>
+</div></main>
+<footer class="site-footer"><div class="wrap"><span>© 2026 Tempus. Офіційна гарантія 5 років.</span><span>Вінниця · +380 00 000 00 00</span></div></footer>
+<script src="script.js"></script></body></html>
